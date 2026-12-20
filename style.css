@@ -68,7 +68,7 @@ p { line-height: 1.6; color: #d9ddd4; font-size: 15px; }
 .tips li, .sources li { margin-bottom: 8px; }
 a { color: var(--accent); }
 
-.legend { position: fixed; right: 16px; top: 64px; z-index: 3; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 12px; opacity: 0; transform: translateY(-6px); transition: 0.3s; pointer-events: none; }
+.legend { position: fixed; right: 64px; bottom: 24px; z-index: 3; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 12px; opacity: 0; transform: translateY(-6px); transition: 0.3s; pointer-events: none; }
 .legend.show { opacity: 1; transform: none; }
 .legend h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
 .legend div { display: flex; align-items: center; gap: 8px; margin: 3px 0; }
@@ -83,6 +83,6 @@ a { color: var(--accent); }
   #story { top: auto; height: 46vh; width: 100%; padding: 12px 12px 30vh; }
   .chapter { min-height: 40vh; margin-bottom: 10vh; }
   h1 { font-size: 30px; } h2 { font-size: 22px; }
-  .legend { top: 60px; right: 10px; }
+  .legend { bottom: auto; top: 60px; right: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .chapter, .legend { transition: none; } }
