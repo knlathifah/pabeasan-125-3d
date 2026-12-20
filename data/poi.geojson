@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.45457,
+     -6.835208
+    ]
+   },
+   "properties": {
+    "nama": "North Wall 125",
+    "jenis": "sektor",
+    "akurasi": "theCrag",
+    "ket_id": "Dinding pertama setelah area parkir; 23 jalur sport + 1 boulder, sebagian besar sudah diganti bolt baru.",
+    "ket_en": "First wall after the parking area; 23 sport routes + 1 boulder, mostly rebolted."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.454947,
+     -6.835442
+    ]
+   },
+   "properties": {
+    "nama": "Citatah 125 / Pabeasan 125 (area)",
+    "jenis": "area",
+    "akurasi": "theCrag",
+    "ket_id": "Titik area di theCrag: 54 jalur, ketinggian ±759–884 mdpl.",
+    "ket_en": "theCrag area point: 54 routes, approx. 759–884 m ASL."
+   }
+  }
+ ]
+}

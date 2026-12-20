@@ -1,0 +1,971 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45432499,
+      -6.83529081,
+      0
+     ],
+     [
+      107.45432159,
+      -6.83529204,
+      4.2
+     ],
+     [
+      107.45432703,
+      -6.83529007,
+      8.4
+     ],
+     [
+      107.45432669,
+      -6.83529019,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 1,
+    "nama": "Pasar / Market",
+    "grade": "4c",
+    "band": 1,
+    "band_label": "Pemula / Beginner (4–5)",
+    "panjang_m": 12,
+    "bolt": 5,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.4543471,
+      -6.83528282,
+      0
+     ],
+     [
+      107.4543505,
+      -6.83528159,
+      4.2
+     ],
+     [
+      107.45434506,
+      -6.83528356,
+      8.4
+     ],
+     [
+      107.4543488,
+      -6.8352822,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 2,
+    "nama": "Timbangan Kiri",
+    "grade": "6a+",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 12,
+    "bolt": 3,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.4543692,
+      -6.83527483,
+      0
+     ],
+     [
+      107.4543658,
+      -6.83527606,
+      2.45
+     ],
+     [
+      107.45437124,
+      -6.83527409,
+      4.9
+     ],
+     [
+      107.4543709,
+      -6.83527422,
+      7.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 3,
+    "nama": "Bor 2",
+    "grade": "5b",
+    "band": 1,
+    "band_label": "Pemula / Beginner (4–5)",
+    "panjang_m": 7,
+    "bolt": 4,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45439131,
+      -6.83526684,
+      0
+     ],
+     [
+      107.45439471,
+      -6.83526561,
+      3.5
+     ],
+     [
+      107.45438926,
+      -6.83526758,
+      7.0
+     ],
+     [
+      107.45439301,
+      -6.83526623,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 4,
+    "nama": "Si Kuning",
+    "grade": "7c+",
+    "band": 4,
+    "band_label": "Ahli / Expert (7b+)",
+    "panjang_m": 10,
+    "bolt": 5,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45441341,
+      -6.83525885,
+      0
+     ],
+     [
+      107.45441001,
+      -6.83526008,
+      4.2
+     ],
+     [
+      107.45441545,
+      -6.83525812,
+      8.4
+     ],
+     [
+      107.45441511,
+      -6.83525824,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 5,
+    "nama": "NN",
+    "grade": "5a",
+    "band": 1,
+    "band_label": "Pemula / Beginner (4–5)",
+    "panjang_m": null,
+    "bolt": null,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45443551,
+      -6.83525086,
+      0
+     ],
+     [
+      107.45443892,
+      -6.83524964,
+      5.25
+     ],
+     [
+      107.45443347,
+      -6.8352516,
+      10.5
+     ],
+     [
+      107.45443722,
+      -6.83525025,
+      15.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 6,
+    "nama": "Rock'n'Roll",
+    "grade": "5a",
+    "band": 1,
+    "band_label": "Pemula / Beginner (4–5)",
+    "panjang_m": 15,
+    "bolt": 6,
+    "bintang": 1,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45445762,
+      -6.83524288,
+      0
+     ],
+     [
+      107.45445422,
+      -6.83524411,
+      4.2
+     ],
+     [
+      107.45445966,
+      -6.83524214,
+      8.4
+     ],
+     [
+      107.45445932,
+      -6.83524226,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 7,
+    "nama": "Poster Kiri",
+    "grade": "7b",
+    "band": 4,
+    "band_label": "Ahli / Expert (7b+)",
+    "panjang_m": 12,
+    "bolt": 6,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45447972,
+      -6.83523489,
+      0
+     ],
+     [
+      107.45448313,
+      -6.83523366,
+      4.2
+     ],
+     [
+      107.45447768,
+      -6.83523563,
+      8.4
+     ],
+     [
+      107.45448142,
+      -6.83523427,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 8,
+    "nama": "Poster Lurus",
+    "grade": "6c",
+    "band": 3,
+    "band_label": "Mahir / Advanced (6c–7a+)",
+    "panjang_m": 12,
+    "bolt": 6,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45450183,
+      -6.8352269,
+      0
+     ],
+     [
+      107.45449843,
+      -6.83522813,
+      4.2
+     ],
+     [
+      107.45450387,
+      -6.83522616,
+      8.4
+     ],
+     [
+      107.45450353,
+      -6.83522629,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 9,
+    "nama": "Poster Kanan",
+    "grade": "6a+",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 12,
+    "bolt": 5,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45452393,
+      -6.83521891,
+      0
+     ],
+     [
+      107.45452733,
+      -6.83521768,
+      3.5
+     ],
+     [
+      107.45452189,
+      -6.83521965,
+      7.0
+     ],
+     [
+      107.45452563,
+      -6.8352183,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 10,
+    "nama": "Chock 8",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 10,
+    "bolt": 6,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45454604,
+      -6.83521092,
+      0
+     ],
+     [
+      107.45454264,
+      -6.83521215,
+      4.2
+     ],
+     [
+      107.45454808,
+      -6.83521019,
+      8.4
+     ],
+     [
+      107.45454774,
+      -6.83521031,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 11,
+    "nama": "Pantat Sapi",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 12,
+    "bolt": 6,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45456814,
+      -6.83520294,
+      0
+     ],
+     [
+      107.45457154,
+      -6.83520171,
+      3.85
+     ],
+     [
+      107.4545661,
+      -6.83520367,
+      7.7
+     ],
+     [
+      107.45456984,
+      -6.83520232,
+      11.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 12,
+    "nama": "Unknown",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 11,
+    "bolt": 6,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45459025,
+      -6.83519495,
+      0
+     ],
+     [
+      107.45458685,
+      -6.83519618,
+      4.2
+     ],
+     [
+      107.45459229,
+      -6.83519421,
+      8.4
+     ],
+     [
+      107.45459195,
+      -6.83519433,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 13,
+    "nama": "Patas",
+    "grade": "6c",
+    "band": 3,
+    "band_label": "Mahir / Advanced (6c–7a+)",
+    "panjang_m": 12,
+    "bolt": null,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45461235,
+      -6.83518696,
+      0
+     ],
+     [
+      107.45461575,
+      -6.83518573,
+      4.2
+     ],
+     [
+      107.45461031,
+      -6.8351877,
+      8.4
+     ],
+     [
+      107.45461405,
+      -6.83518634,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 14,
+    "nama": "Dadapangan",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 12,
+    "bolt": null,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45463446,
+      -6.83517897,
+      0
+     ],
+     [
+      107.45463106,
+      -6.8351802,
+      3.85
+     ],
+     [
+      107.4546365,
+      -6.83517823,
+      7.7
+     ],
+     [
+      107.45463616,
+      -6.83517836,
+      11.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 15,
+    "nama": "Rock Star",
+    "grade": "6c",
+    "band": 3,
+    "band_label": "Mahir / Advanced (6c–7a+)",
+    "panjang_m": 11,
+    "bolt": 5,
+    "bintang": 3,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45465656,
+      -6.83517098,
+      0
+     ],
+     [
+      107.45465996,
+      -6.83516975,
+      3.5
+     ],
+     [
+      107.45465452,
+      -6.83517172,
+      7.0
+     ],
+     [
+      107.45465826,
+      -6.83517037,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 16,
+    "nama": "Torse",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 10,
+    "bolt": 5,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45467867,
+      -6.83516299,
+      0
+     ],
+     [
+      107.45467527,
+      -6.83516422,
+      3.5
+     ],
+     [
+      107.45468071,
+      -6.83516226,
+      7.0
+     ],
+     [
+      107.45468037,
+      -6.83516238,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 17,
+    "nama": "Cobra",
+    "grade": "6b",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 10,
+    "bolt": 7,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45470077,
+      -6.83515501,
+      0
+     ],
+     [
+      107.45470417,
+      -6.83515378,
+      3.5
+     ],
+     [
+      107.45469873,
+      -6.83515574,
+      7.0
+     ],
+     [
+      107.45470247,
+      -6.83515439,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 18,
+    "nama": "Megan",
+    "grade": "6c",
+    "band": 3,
+    "band_label": "Mahir / Advanced (6c–7a+)",
+    "panjang_m": 10,
+    "bolt": 7,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45472288,
+      -6.83514702,
+      0
+     ],
+     [
+      107.45471948,
+      -6.83514825,
+      3.5
+     ],
+     [
+      107.45472492,
+      -6.83514628,
+      7.0
+     ],
+     [
+      107.45472458,
+      -6.8351464,
+      10.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 19,
+    "nama": "SS-IX",
+    "grade": "5b",
+    "band": 1,
+    "band_label": "Pemula / Beginner (4–5)",
+    "panjang_m": 10,
+    "bolt": 7,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45474498,
+      -6.83513903,
+      0
+     ],
+     [
+      107.45474838,
+      -6.8351378,
+      4.2
+     ],
+     [
+      107.45474294,
+      -6.83513977,
+      8.4
+     ],
+     [
+      107.45474668,
+      -6.83513841,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 20,
+    "nama": "Hendro",
+    "grade": "6a/a+",
+    "band": 2,
+    "band_label": "Menengah / Intermediate (6a–6b+)",
+    "panjang_m": 12,
+    "bolt": 8,
+    "bintang": 2,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45476709,
+      -6.83513104,
+      0
+     ],
+     [
+      107.45476369,
+      -6.83513227,
+      4.2
+     ],
+     [
+      107.45476913,
+      -6.8351303,
+      8.4
+     ],
+     [
+      107.45476879,
+      -6.83513043,
+      12.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 21,
+    "nama": "Dakota",
+    "grade": "6c",
+    "band": 3,
+    "band_label": "Mahir / Advanced (6c–7a+)",
+    "panjang_m": null,
+    "bolt": null,
+    "bintang": 3,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45478919,
+      -6.83512305,
+      0
+     ],
+     [
+      107.45479259,
+      -6.83512182,
+      4.55
+     ],
+     [
+      107.45478715,
+      -6.83512379,
+      9.1
+     ],
+     [
+      107.45479089,
+      -6.83512244,
+      13.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 22,
+    "nama": "Bor 7 / Bor Tujuh",
+    "grade": "7b-c",
+    "band": 4,
+    "band_label": "Ahli / Expert (7b+)",
+    "panjang_m": 13,
+    "bolt": 6,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": null,
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.4548113,
+      -6.83511506,
+      0
+     ],
+     [
+      107.45480789,
+      -6.83511629,
+      4.55
+     ],
+     [
+      107.45481334,
+      -6.83511433,
+      9.1
+     ],
+     [
+      107.454813,
+      -6.83511445,
+      13.0
+     ]
+    ]
+   },
+   "properties": {
+    "no": 23,
+    "nama": "Siberat",
+    "grade": "7c+/8a",
+    "band": 4,
+    "band_label": "Ahli / Expert (7b+)",
+    "panjang_m": 13,
+    "bolt": 7,
+    "bintang": 0,
+    "sektor": "North Wall 125",
+    "fa": "1990",
+    "sumber": "theCrag.com (Citatah 125 / North Wall 125)",
+    "catatan": "Posisi garis ilustratif, bukan topo resmi / Illustrative line position, not an official topo"
+   }
+  }
+ ]
+}

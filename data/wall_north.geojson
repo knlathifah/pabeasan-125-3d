@@ -1,0 +1,27 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      107.45430134221445,
+      -6.835305088447424,
+      0
+     ],
+     [
+      107.45483865778556,
+      -6.835110911552576,
+      0
+     ]
+    ]
+   },
+   "properties": {
+    "nama": "North Wall 125 (panel ilustratif)",
+    "tinggi_m": 16
+   }
+  }
+ ]
+}

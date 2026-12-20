@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tebing Pabeasan 125 — 3D Climbing Routes</title>
+  <meta name="description" content="Interactive 3D story of Tebing Pabeasan 125 (Citatah 125), Padalarang, West Java — built with ArcGIS Maps SDK for JavaScript." />
+  <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/dark/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="viewDiv" aria-label="3D scene"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> Pabeasan 125 <small>3D</small></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="id" class="active">ID</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="story">
+    <section class="chapter" data-cam="intro">
+      <p class="kicker" data-i18n="k1"></p>
+      <h1 data-i18n="t1"></h1>
+      <p data-i18n="p1"></p>
+      <p class="hint" data-i18n="scroll"></p>
+    </section>
+
+    <section class="chapter" data-cam="region">
+      <p class="kicker" data-i18n="k2"></p>
+      <h2 data-i18n="t2"></h2>
+      <p data-i18n="p2"></p>
+      <ul class="facts">
+        <li><b>±125 m</b><span data-i18n="f1"></span></li>
+        <li><b>54</b><span data-i18n="f2"></span></li>
+        <li><b>759–884</b><span data-i18n="f3"></span></li>
+      </ul>
+    </section>
+
+    <section class="chapter" data-cam="history">
+      <p class="kicker" data-i18n="k3"></p>
+      <h2 data-i18n="t3"></h2>
+      <ol class="timeline">
+        <li><b>1976</b><span data-i18n="h1"></span></li>
+        <li><b>1977</b><span data-i18n="h2"></span></li>
+        <li><b>1985</b><span data-i18n="h3"></span></li>
+      </ol>
+    </section>
+
+    <section class="chapter" data-cam="karst">
+      <p class="kicker" data-i18n="k4"></p>
+      <h2 data-i18n="t4"></h2>
+      <p data-i18n="p4"></p>
+      <ol class="timeline">
+        <li><b>2010</b><span data-i18n="c1"></span></li>
+        <li><b>2012</b><span data-i18n="c2"></span></li>
+        <li><b>2024</b><span data-i18n="c3"></span></li>
+      </ol>
+    </section>
+
+    <section class="chapter" data-cam="wall">
+      <p class="kicker" data-i18n="k5"></p>
+      <h2 data-i18n="t5"></h2>
+      <p data-i18n="p5"></p>
+      <div class="filters" id="filters"></div>
+      <ol class="routes" id="routeList"></ol>
+      <p class="note" data-i18n="disclaimer"></p>
+    </section>
+
+    <section class="chapter" data-cam="closeup">
+      <p class="kicker" data-i18n="k6"></p>
+      <h2 data-i18n="t6"></h2>
+      <p data-i18n="p6"></p>
+      <ul class="tips">
+        <li data-i18n="tip1"></li>
+        <li data-i18n="tip2"></li>
+        <li data-i18n="tip3"></li>
+      </ul>
+    </section>
+
+    <section class="chapter last" data-cam="region">
+      <p class="kicker" data-i18n="k7"></p>
+      <h2 data-i18n="t7"></h2>
+      <ul class="sources">
+        <li><a href="https://www.thecrag.com/en/climbing/indonesia/area/1121876772" target="_blank" rel="noopener">theCrag — Citatah 125</a></li>
+        <li><a href="https://digitalmama.id/2026/07/tebing-pabeasan-125-benteng-terakhir-karst-padalarang-yang-diselamatkan-para-pemanjat/" target="_blank" rel="noopener">digitalMamaID — Tebing Pabeasan 125 (2026)</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Citatah_Cliffs" target="_blank" rel="noopener">Wikipedia — Citatah Cliffs</a></li>
+        <li><a href="https://storymaps.arcgis.com/stories/77b2ace255e9476c8246a4bc4cce923f" target="_blank" rel="noopener">Inspiration: Unaweep Canyon — 3D Climbing Routes (ArcGIS StoryMaps)</a></li>
+      </ul>
+      <p class="note" data-i18n="credit"></p>
+    </section>
+  </main>
+
+  <div id="legend" class="legend"></div>
+
+  <script src="https://js.arcgis.com/4.34/"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
