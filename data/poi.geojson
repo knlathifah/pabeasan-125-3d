@@ -7,13 +7,13 @@
     "type": "Point",
     "coordinates": [
      107.45457,
-     -6.835208
+     -6.834354600480086
     ]
    },
    "properties": {
     "nama": "North Wall 125",
     "jenis": "sektor",
-    "akurasi": "theCrag",
+    "akurasi": "perkiraan / approx.",
     "ket_id": "Dinding pertama setelah area parkir; 23 jalur sport + 1 boulder, sebagian besar sudah diganti bolt baru.",
     "ket_en": "First wall after the parking area; 23 sport routes + 1 boulder, mostly rebolted."
    }

@@ -13,7 +13,7 @@ require([
   const t = (k) => (window.I18N[lang] && window.I18N[lang][k]) || k;
 
   // ---------- geometry helpers ----------
-  const WALL = { lon: 107.45457, lat: -6.835208, heading: 160 }; // camera looks SSE at the NNW-facing wall
+  const WALL = { lon: 107.45457, lat: -6.834354, heading: 170 }; // base of the north face; camera looks S at the N-facing wall
   const R = 6378137;
   function offset(lon, lat, distM, bearingDeg) {
     const b = (bearingDeg * Math.PI) / 180;
@@ -122,12 +122,12 @@ require([
   }
   let siberat = { lon: WALL.lon, lat: WALL.lat };
   const CAMS = {
-    intro: () => camAt(520, 340, 260, 160, 62),
+    intro: () => camAt(560, 350, 230, 170, 60),
     region: () => camAt(4200, 20, 2600, 200, 52),
-    history: () => camAt(260, 300, 120, 120, 68),
+    history: () => camAt(300, 300, 140, 120, 66),
     karst: () => camAt(700, 70, 330, 250, 60),
-    wall: () => camAt(70, 340, 9, 160, 86),
-    closeup: () => camAt(26, 335, 7, 155, 84, siberat)
+    wall: () => camAt(75, 350, 14, 170, 82),
+    closeup: () => camAt(28, 345, 9, 165, 82, siberat)
   };
   let current = null;
   function fly(key) {
@@ -173,7 +173,7 @@ require([
     if (lv) highlight = lv.highlight(oid);
     const p = f.geometry.paths[0][0];
     current = null;
-    view.goTo(camAt(24, 340, 6, 160, 84, { lon: p[0], lat: p[1] }), { duration: 1400 }).catch(() => {});
+    view.goTo(camAt(26, 350, 8, 170, 82, { lon: p[0], lat: p[1] }), { duration: 1400 }).catch(() => {});
     view.openPopup({ features: [f], location: f.geometry.extent.center });
   }
 
